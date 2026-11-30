@@ -1,0 +1,5 @@
+Dynamic evaluation turns a small model's weights into a cache of recent context
+This memory needs input locality, is tied to the book and is evicted by other text
+The memory sits mostly in the MLPs and costs out-of-domain knowledge
+On long books, a 14M model closes half the gap to a frozen model twice its size
+Decoupling the cache from general knowledge could better exploit temporal locality
